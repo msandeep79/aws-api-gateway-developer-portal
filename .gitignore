@@ -31,5 +31,5 @@ npm-debug.log
 packaged*.yaml
 cognito.js
 .idea
-.vscode
 *.iml
+config.bat
